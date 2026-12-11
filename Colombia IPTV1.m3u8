@@ -1,0 +1,364 @@
+#EXTM3U
+#PLAYLIST:Colombia IPTV1
+# Built with the CODECS.COM Playlist Builder
+
+#EXTINF:-1,truco truco une ver iptv
+truco truco une ver iptv
+
+#EXTINF:-1,[2][Variedades] UNE Informativo
+udp://@239.0.4.2:5501
+
+#EXTINF:-1,[3][Colombiano] Canal U
+udp://@239.0.4.3:5501
+
+#EXTINF:-1,[4][Colombiano] Canal UNO
+udp://@239.0.4.4:5501
+
+#EXTINF:-1,[5][Colombiano] Tele Antioquia
+udp://@239.0.4.5:5501
+
+#EXTINF:-1,[6][Colombiano] Tele Medellín
+udp://@239.0.4.6:5501
+
+#EXTINF:-1,[7][Colombiano] Caracol
+udp://@239.0.4.7:5501
+
+#EXTINF:-1,[8][Variedades] Canal UNE
+udp://@239.0.4.8:5501
+
+#EXTINF:-1,[9][Colombiano] RCN
+udp://@239.0.4.9:5501
+
+#EXTINF:-1,[10][Variedades] Cosmovisión
+udp://@239.0.4.10:5501
+
+#EXTINF:-1,[11][Infantil] Disney Channel
+udp://@239.0.4.11:5501
+
+#EXTINF:-1,[12][Infantil] Discovery Kids
+udp://@239.0.4.12:5501
+
+#EXTINF:-1,[13][Colombiano] Canal Institucional
+udp://@239.0.4.13:5501
+
+#EXTINF:-1,[14][Infantil] Disney XD
+udp://@239.0.4.14:5501
+
+#EXTINF:-1,[15][Infantil] Disney Junior
+udp://@239.0.4.15:5501
+
+#EXTINF:-1,[16][Infantil] Cartoon Network
+udp://@239.0.4.16:5501
+
+#EXTINF:-1,[17][Infantil] Nickelodeon
+udp://@239.0.4.17:5501
+
+#EXTINF:-1,[18][Infantil] Boomerang
+udp://@239.0.4.18:5501
+
+#EXTINF:-1,[19][Informativo] CNN Español
+udp://@239.0.4.19:5501
+
+#EXTINF:-1,[20][Informativo] RCN24 - Nuestra Tele Noticias
+udp://@239.0.4.20:5501
+
+#EXTINF:-1,[21][Informativo] Cablenoticias
+udp://@239.0.4.21:5501
+
+#EXTINF:-1,[22][Informativo] CNN Internacional
+udp://@239.0.4.22:5501
+
+#EXTINF:-1,[23][Internacional] BBC World
+udp://@239.0.4.23:5501
+
+#EXTINF:-1,[24][Colombiano] Señal Colombia
+udp://@239.0.4.24:5501
+
+#EXTINF:-1,[25][Informativo] Bloomberg
+udp://@239.0.4.25:5501
+
+#EXTINF:-1,[26][Deportes] Fox Sports
+udp://@239.0.4.26:5501
+
+#EXTINF:-1,[27][Deportes] Fox Sports 2
+udp://@239.0.4.27:5501
+
+#EXTINF:-1,[28][Deportes] Fox Sports 3
+udp://@239.0.4.28:5501
+
+#EXTINF:-1,[29][Deportes] ESPN
+udp://@239.0.4.29:5501
+
+#EXTINF:-1,[30][Deportes] ESPN+
+udp://@239.0.4.30:5501
+
+#EXTINF:-1,[31][Cultural] Discovery Channel
+udp://@239.0.4.31:5501
+
+#EXTINF:-1,[32][Cultural] Animal Planet
+udp://@239.0.4.32:5501
+
+#EXTINF:-1,[33][Especializado] Discovery H &H
+udp://@239.0.4.33:5501
+
+#EXTINF:-1,[34][Cultural] Discovery T &L
+udp://@239.0.4.34:5501
+
+#EXTINF:-1,[35][Cultural] National Geographic
+udp://@239.0.4.35:5501
+
+#EXTINF:-1,[36][Especializado] Infinito
+udp://@239.0.4.36:5501
+
+#EXTINF:-1,[37][Cultural] The History Channel
+udp://@239.0.4.37:5501
+
+#EXTINF:-1,[38][Cultural] Film & Arts
+udp://@239.0.4.38:5501
+
+#EXTINF:-1,[39][Cine] Universal Channel
+udp://@239.0.4.39:5501
+
+#EXTINF:-1,[40][Cine] Studio Universal
+udp://@239.0.4.40:5501
+
+#EXTINF:-1,[41][Cine] The Film Zone
+udp://@239.0.4.41:5501
+
+#EXTINF:-1,[42][Cine] TNT
+udp://@239.0.4.42:5501
+
+#EXTINF:-1,[43][Cine] TCM
+udp://@239.0.4.43:5501
+
+#EXTINF:-1,[44][Cine] Space
+udp://@239.0.4.44:5501
+
+#EXTINF:-1,[45][Cine] Cinemax
+udp://@239.0.4.45:5501
+
+#EXTINF:-1,[46][Cine] Cinema Golden Choice
+udp://@239.0.4.46:5501
+
+#EXTINF:-1,[47][Cine] MGM
+udp://@239.0.4.47:5501
+
+#EXTINF:-1,[48][Variedades] Eurochannel
+udp://@239.0.4.48:5501
+
+#EXTINF:-1,[49][Cultural] ID
+udp://@239.0.4.49:5501
+
+#EXTINF:-1,[50][Series] Fox
+udp://@239.0.4.50:5501
+
+#EXTINF:-1,[51][Series] Fx
+udp://@239.0.4.51:5501
+
+#EXTINF:-1,[52][Series] Fox Life
+udp://@239.0.4.52:5501
+
+#EXTINF:-1,[53][Series] AXN
+udp://@239.0.4.53:5501
+
+#EXTINF:-1,[54][Series] Sony
+udp://@239.0.4.54:5501
+
+#EXTINF:-1,[55][Series] Warner Channel
+udp://@239.0.4.55:5501
+
+#EXTINF:-1,[56][Cultural] A & E
+udp://@239.0.4.56:5501
+
+#EXTINF:-1,[57][Colombiano] Televida
+udp://@239.0.4.57:5501
+
+#EXTINF:-1,[58][Religioso] EWTN
+udp://@239.0.4.58:5501
+
+#EXTINF:-1,[59][Variedades] Life Design TV
+udp://@239.0.4.59:5501
+
+#EXTINF:-1,[60][Variedades] Utilisima Satelital
+udp://@239.0.4.60:5501
+
+#EXTINF:-1,[144][Variedades] VMAS TV
+udp://@239.0.4.144:5501
+
+#EXTINF:-1,[162][Infantil] Tooncast
+udp://@239.0.4.162:5501
+
+#EXTINF:-1,[171][Especializado] Isat
+udp://@239.0.4.171:5501
+
+#EXTINF:-1,[174][Cine] Multipremier
+udp://@239.0.4.174:5501
+
+#EXTINF:-1,[175][Cine] Cine Latino
+udp://@239.0.4.175:5501
+
+#EXTINF:-1,[181][Variedades] TL Novelas
+udp://@239.0.4.181:5501
+
+#EXTINF:-1,[182][Variedades] TIIN
+udp://@239.0.4.182:5501
+
+#EXTINF:-1,[183][Cine] De Pelicula
+udp://@239.0.4.183:5501
+
+#EXTINF:-1,[184][Series] Golden Edge
+udp://@239.0.4.184:5501
+
+#EXTINF:-1,[185][Variedades] Distrito Comedia
+udp://@239.0.4.185:5501
+
+#EXTINF:-1,[186][Variedades] Telemundo
+udp://@239.0.4.186:5501
+
+#EXTINF:-1,[187][Series] C Beebies
+udp://@239.0.4.187:5501
+
+#EXTINF:-1,[188][Musical] Ritmo Son
+udp://@239.0.4.188:5501
+
+#EXTINF:-1,[189][Musical] Telehit
+udp://@239.0.4.189:5501
+
+#EXTINF:-1,[190][Musical] Bandamax
+udp://@239.0.4.190:5501
+
+#EXTINF:-1,[200][HD] Fox/NatGeo HD
+udp://@239.0.4.200:5501
+
+#EXTINF:-1,[201][HD] Discovery Theater HD
+udp://@239.0.4.201:5501
+
+#EXTINF:-1,[202][HD] Rush HD
+udp://@239.0.4.202:5501
+
+#EXTINF:-1,[203][HD] ESPN HD
+udp://@239.0.4.203:5501
+
+#EXTINF:-1,[204][HD] FoxSports HD
+udp://@239.0.4.204:5501
+
+#EXTINF:-1,[205][HD] NatGeoWild HD
+udp://@239.0.4.205:5501
+
+#EXTINF:-1,[206][HD] Cinecanal HD
+udp://@239.0.4.206:5501
+
+#EXTINF:-1,[207][HD] Universal HD
+udp://@239.0.4.207:5501
+
+#EXTINF:-1,[208][HD] History HD
+udp://@239.0.4.208:5501
+
+#EXTINF:-1,[209][HD] Concert Channel HD
+udp://@239.0.4.209:5501
+
+#EXTINF:-1,[210][HD] SUN Channel HD
+udp://@239.0.4.210:5501
+
+#EXTINF:-1,[211][HD] RCN HD
+udp://@239.0.4.211:5501
+
+#EXTINF:-1,[212][HD] Caracol HD
+udp://@239.0.4.212:5501
+
+#EXTINF:-1,[213][HD] Sony HD
+udp://@239.0.4.213:5501
+
+#EXTINF:-1,[214][HD] A&E HD
+udp://@239.0.4.214:5501
+
+#EXTINF:-1,[215][HD] WARNER HD
+udp://@239.0.4.215:5501
+
+#EXTINF:-1,[216][HD] AXN HD
+udp://@239.0.4.216:5501
+
+#EXTINF:-1,[217][HD] Trace Sports HD
+udp://@239.0.4.217:5501
+
+#EXTINF:-1,[218][HD] Hollywood HD
+udp://@239.0.4.218:5501
+
+#EXTINF:-1,[219][HD] Action HD
+udp://@239.0.4.219:5501
+
+#EXTINF:-1,[220][HD] TNT HD
+udp://@239.0.4.220:5501
+
+#EXTINF:-1,[221][HD] SPACE HD
+udp://@239.0.4.221:5501
+
+#EXTINF:-1,[222][HD] MGM HD
+udp://@239.0.4.222:5501
+
+#EXTINF:-1,[223][HD] GOLDEN HD
+udp://@239.0.4.223:5501
+
+#EXTINF:-1,[224][HD] FX HD
+udp://@239.0.4.224:5501
+
+#EXTINF:-1,[225][HD] THE FILM ZONE HD
+udp://@239.0.4.225:5501
+
+#EXTINF:-1,[226][HD] COMEDY HD
+udp://@239.0.4.226:5501
+
+#EXTINF:-1,[227][HD] DPELICULA HD
+udp://@239.0.4.227:5501
+
+#EXTINF:-1,[228][HD] TRU TV HD
+udp://@239.0.4.228:5501
+
+#EXTINF:-1,[229][HD] ESPN 3 HD
+udp://@239.0.4.229:5501
+
+#EXTINF:-1,[230][HD] BBC HD
+udp://@239.0.4.230:5501
+
+#EXTINF:-1,[231][HD] TLC HD
+udp://@239.0.4.231:5501
+
+#EXTINF:-1,[232][HD] C ESTRELL HD
+udp://@239.0.4.232:5501
+
+#EXTINF:-1,[233][HD] TELEHIT HD
+udp://@239.0.4.233:5501
+
+#EXTINF:-1,[234][HD] MTV HD
+udp://@239.0.4.234:5501
+
+#EXTINF:-1,[235][HD] VH1 HD
+udp://@239.0.4.235:5501
+
+#EXTINF:-1,[236][HD] NICK HD
+udp://@239.0.4.236:5501
+
+#EXTINF:-1,[237][HD] Mi Musica HD
+udp://@239.0.4.237:5501
+
+#EXTINF:-1,[238][HD] PASIONES HD
+udp://@239.0.4.238:5501
+
+#EXTINF:-1,[239][HD] AZTECA HD
+udp://@239.0.4.239:5501
+
+#EXTINF:-1,[240][HD] DISC H&H HD
+udp://@239.0.4.240:5501
+
+#EXTINF:-1,[241][HD] ID HD
+udp://@239.0.4.241:5501
+
+#EXTINF:-1,[242][Adultos] PLAYBOY HD
+udp://@239.0.4.242:5501
+
+#EXTINF:-1,[252][HD] UNE HD
+udp://@239.0.4.252:5501
+
+#EXTINF:-1,[300][Especializado] Mosaico Noticias y Deportes
+udp://@239.0.40.45:5501
+
